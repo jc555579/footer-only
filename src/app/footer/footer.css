@@ -1,0 +1,71 @@
+/* Footer background */
+.footer-custom-bg {
+  background-color: #5c2d0c;
+}
+
+/* Footer links */
+.footer-link {
+  color: #ffffff !important;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #ADFF2F !important;
+}
+
+.built-by {
+  color: #ADFF2F;
+}
+
+/* Lime heart */
+.text-lime {
+  color: #ADFF2F;
+}
+
+/* Social media icons */
+.social-icon {
+  color: #f0e9e9; 
+  font-size: 1.5rem;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.social-icon:hover {
+  color: #ADFF2F;
+  transform: scale(1.2);
+}
+
+/* Responsive tweaks */
+
+/* Small screens */
+@media (max-width: 576px) {
+  .social-icon {
+    font-size: 1.25rem;
+    margin: 0 0.25rem;
+  }
+
+  .footer-link {
+    font-size: 0.875rem;
+  }
+
+  .footer .nav {
+    justify-content: center !important;
+  }
+
+  .footer .nav-item {
+    margin: 0.25rem 0.5rem;
+  }
+}
+
+/* Medium screens */
+@media (max-width: 768px) {
+  .social-icon {
+    margin: 0 0.5rem;
+  }
+}
+
+/* Allow nav links and icons to wrap properly */
+.footer .nav,
+.footer ul.list-unstyled {
+  flex-wrap: wrap;
+}

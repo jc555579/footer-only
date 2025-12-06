@@ -1,3 +1,3 @@
-import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+// src/app/app.routes.ts
+// Placeholder for future routing
+export const routes = [];
